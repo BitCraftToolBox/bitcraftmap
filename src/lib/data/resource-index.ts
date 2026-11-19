@@ -281,22 +281,22 @@ export const resourceIndex: ResourceIndex = { // Generated array
     },
     "52": {
         tier: 4,
-        name: "Basalt Outcrop",
+        name: "Sodalite Outcrop",
         tag: "Rock Outcrop"
     },
     "53": {
         tier: 4,
-        name: "Basalt Stalagmite",
+        name: "Sodalite Stalagmite",
         tag: "Rock Boulder"
     },
     "54": {
         tier: 5,
-        name: "Diorite Outcrop",
+        name: "Fluorite Outcrop",
         tag: "Rock Outcrop"
     },
     "55": {
         tier: 5,
-        name: "Diorite Boulder",
+        name: "Fluorite Boulder",
         tag: "Rock Boulder"
     },
     "56": {
@@ -1316,7 +1316,7 @@ export const resourceIndex: ResourceIndex = { // Generated array
     },
     "4050005": {
         tier: 4,
-        name: "Diorite Pillar",
+        name: "Fluorite Pillar",
         tag: "Rock Boulder"
     },
     "4050006": {
@@ -1376,7 +1376,7 @@ export const resourceIndex: ResourceIndex = { // Generated array
     },
     "5050002": {
         tier: 5,
-        name: "Diorite Pillar Interior",
+        name: "Fluorite Pillar Interior",
         tag: "Rock Boulder"
     },
     "5110000": {
@@ -1501,7 +1501,7 @@ export const resourceIndex: ResourceIndex = { // Generated array
     },
     "70663203": {
         tier: 10,
-        name: "Tier 10 Boulder",
+        name: "Quartzite Boulder",
         tag: "Rock Boulder"
     },
     "71559749": {
@@ -2026,7 +2026,7 @@ export const resourceIndex: ResourceIndex = { // Generated array
     },
     "479638263": {
         tier: 8,
-        name: "Tier 8 Boulder",
+        name: "Turquoise Boulder",
         tag: "Rock Boulder"
     },
     "481074416": {
@@ -2911,7 +2911,7 @@ export const resourceIndex: ResourceIndex = { // Generated array
     },
     "1113640469": {
         tier: 9,
-        name: "Tier 9 Outcrop",
+        name: "Basalt Cluster",
         tag: "Rock Outcrop"
     },
     "1114223333": {
@@ -3371,7 +3371,7 @@ export const resourceIndex: ResourceIndex = { // Generated array
     },
     "1423928615": {
         tier: 8,
-        name: "Tier 8 Outcrop",
+        name: "Turquoise Outcrop",
         tag: "Rock Outcrop"
     },
     "1424086219": {
@@ -3416,7 +3416,7 @@ export const resourceIndex: ResourceIndex = { // Generated array
     },
     "1440062914": {
         tier: 7,
-        name: "Tier 7 Boulder",
+        name: "Carnotite Boulder",
         tag: "Rock Boulder"
     },
     "1444297495": {
@@ -4021,7 +4021,7 @@ export const resourceIndex: ResourceIndex = { // Generated array
     },
     "1902966974": {
         tier: 9,
-        name: "Tier 9 Boulder",
+        name: "Basalt Pillars",
         tag: "Rock Boulder"
     },
     "1908426535": {
@@ -4176,7 +4176,7 @@ export const resourceIndex: ResourceIndex = { // Generated array
     },
     "1996631377": {
         tier: 10,
-        name: "Tier 10 Outcrop",
+        name: "Quartzite Outcrop",
         tag: "Rock Outcrop"
     },
     "1996878923": {
@@ -4351,7 +4351,7 @@ export const resourceIndex: ResourceIndex = { // Generated array
     },
     "2104975743": {
         tier: 7,
-        name: "Tier 7 Outcrop",
+        name: "Carnotite Outcrop",
         tag: "Rock Outcrop"
     },
     "2109001093": {
