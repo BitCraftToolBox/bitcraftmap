@@ -1729,6 +1729,11 @@ export const resourceIndex: ResourceIndex = { // Generated array
         name: "Ancient Broken Bridge",
         tag: "Dungeon Obstacle"
     },
+    "244870985": {
+        tier: -1,
+        name: "Winter Light (III)",
+        tag: "Seasonal Resource"
+    },
     "246146358": {
         tier: 6,
         name: "Rathium Vein Interior Depleted",
@@ -2268,6 +2273,11 @@ export const resourceIndex: ResourceIndex = { // Generated array
         tier: 8,
         name: "Rich Celestium Deposit",
         tag: "Ore Vein"
+    },
+    "682263324": {
+        tier: -1,
+        name: "Winter Light (I)",
+        tag: "Seasonal Resource"
     },
     "685192075": {
         tier: 4,
@@ -2849,6 +2859,11 @@ export const resourceIndex: ResourceIndex = { // Generated array
         name: "Snow Pile",
         tag: "Seasonal"
     },
+    "1077298698": {
+        tier: -1,
+        name: "Winter Light (IV)",
+        tag: "Seasonal Resource"
+    },
     "1077990023": {
         tier: 4,
         name: "Elenvar Vein Interior",
@@ -3289,6 +3304,11 @@ export const resourceIndex: ResourceIndex = { // Generated array
         name: "Astralite Vein Interior Depleted",
         tag: "Ore Vein"
     },
+    "1364517437": {
+        tier: -1,
+        name: "Winter Light (II)",
+        tag: "Seasonal Resource"
+    },
     "1365934955": {
         tier: 5,
         name: "Luminite Vein Interior Depleted",
@@ -3303,6 +3323,11 @@ export const resourceIndex: ResourceIndex = { // Generated array
         tier: -1,
         name: "Windstream",
         tag: "Quest Resource"
+    },
+    "1373910793": {
+        tier: -1,
+        name: "Giant Holiday Tree",
+        tag: "Seasonal Resource"
     },
     "1374765351": {
         tier: 7,
@@ -3709,6 +3734,11 @@ export const resourceIndex: ResourceIndex = { // Generated array
         name: "Hardened Ornate Quarry Rock",
         tag: "Rock"
     },
+    "1656516829": {
+        tier: -1,
+        name: "Winter Light (V)",
+        tag: "Seasonal Resource"
+    },
     "1657885116": {
         tier: 8,
         name: "Pristine Mushroom",
@@ -3978,6 +4008,186 @@ export const resourceIndex: ResourceIndex = { // Generated array
         tier: 9,
         name: "Magnificent Hexite Infused Tree",
         tag: "Hexite Infused Tree"
+    },
+    "1874501001": {
+        tier: -1,
+        name: "Rumbagh's Autumn Forest Storehouse",
+        tag: "Merchanting"
+    },
+    "1874501002": {
+        tier: -1,
+        name: "Rumbagh's Autumn Forest Dropoff",
+        tag: "Merchanting"
+    },
+    "1874501003": {
+        tier: -1,
+        name: "Rumbagh's Breezy Grasslands Storehouse",
+        tag: "Merchanting"
+    },
+    "1874501004": {
+        tier: -1,
+        name: "Rumbagh's Breezy Grasslands Dropoff",
+        tag: "Merchanting"
+    },
+    "1874501005": {
+        tier: -1,
+        name: "Rumbagh's Calm Forest Storehouse",
+        tag: "Merchanting"
+    },
+    "1874501006": {
+        tier: -1,
+        name: "Rumbagh's Calm Forest Dropoff",
+        tag: "Merchanting"
+    },
+    "1874501007": {
+        tier: -1,
+        name: "Rumbagh's Cave Storehouse",
+        tag: "Merchanting"
+    },
+    "1874501008": {
+        tier: -1,
+        name: "Rumbagh's Cave Dropoff",
+        tag: "Merchanting"
+    },
+    "1874501009": {
+        tier: -1,
+        name: "Rumbagh's Deserted Beach Storehouse",
+        tag: "Merchanting"
+    },
+    "1874501010": {
+        tier: -1,
+        name: "Rumbagh's Deserted Beach Dropoff",
+        tag: "Merchanting"
+    },
+    "1874501011": {
+        tier: -1,
+        name: "Rumbagh's Desert Wasteland Storehouse",
+        tag: "Merchanting"
+    },
+    "1874501012": {
+        tier: -1,
+        name: "Rumbagh's Desert Wasteland Dropoff",
+        tag: "Merchanting"
+    },
+    "1874501013": {
+        tier: -1,
+        name: "Rumbagh's Jungle Storehouse",
+        tag: "Merchanting"
+    },
+    "1874501014": {
+        tier: -1,
+        name: "Rumbagh's Jungle Dropoff",
+        tag: "Merchanting"
+    },
+    "1874501015": {
+        tier: -1,
+        name: "Rumbagh's Misty Tundra Storehouse",
+        tag: "Merchanting"
+    },
+    "1874501016": {
+        tier: -1,
+        name: "Rumbagh's Misty Tundra Dropoff",
+        tag: "Merchanting"
+    },
+    "1874501017": {
+        tier: -1,
+        name: "Rumbagh's Open Ocean Storehouse",
+        tag: "Merchanting"
+    },
+    "1874501018": {
+        tier: -1,
+        name: "Rumbagh's Open Ocean Dropoff",
+        tag: "Merchanting"
+    },
+    "1874501019": {
+        tier: -1,
+        name: "Rumbagh's Pine Woods Storehouse",
+        tag: "Merchanting"
+    },
+    "1874501020": {
+        tier: -1,
+        name: "Rumbagh's Pine Woods Dropoff",
+        tag: "Merchanting"
+    },
+    "1874501021": {
+        tier: -1,
+        name: "Rumbagh's Rocky Garden Storehouse",
+        tag: "Merchanting"
+    },
+    "1874501022": {
+        tier: -1,
+        name: "Rumbagh's Rocky Garden Dropoff",
+        tag: "Merchanting"
+    },
+    "1874501023": {
+        tier: -1,
+        name: "Rumbagh's Safe Meadows Storehouse",
+        tag: "Merchanting"
+    },
+    "1874501024": {
+        tier: -1,
+        name: "Rumbagh's Safe Meadows Dropoff",
+        tag: "Merchanting"
+    },
+    "1874501025": {
+        tier: -1,
+        name: "Rumbagh's Sapwoods Storehouse",
+        tag: "Merchanting"
+    },
+    "1874501026": {
+        tier: -1,
+        name: "Rumbagh's Sapwoods Dropoff",
+        tag: "Merchanting"
+    },
+    "1874501027": {
+        tier: -1,
+        name: "Rumbagh's Snowy Peaks Storehouse",
+        tag: "Merchanting"
+    },
+    "1874501028": {
+        tier: -1,
+        name: "Rumbagh's Snowy Peaks Dropoff",
+        tag: "Merchanting"
+    },
+    "1874501029": {
+        tier: -1,
+        name: "Rumbagh's Swamp Storehouse",
+        tag: "Merchanting"
+    },
+    "1874501030": {
+        tier: -1,
+        name: "Rumbagh's Swamp Dropoff",
+        tag: "Merchanting"
+    },
+    "1874501031": {
+        tier: -1,
+        name: "Rumbagh's Tropical Canopy Storehouse",
+        tag: "Merchanting"
+    },
+    "1874501032": {
+        tier: -1,
+        name: "Rumbagh's Tropical Canopy Dropoff",
+        tag: "Merchanting"
+    },
+    "1874501033": {
+        tier: -1,
+        name: "Rumbagh's Uncharted Ocean Storehouse",
+        tag: "Merchanting"
+    },
+    "1874501034": {
+        tier: -1,
+        name: "Rumbagh's Uncharted Ocean Dropoff",
+        tag: "Merchanting"
+    },
+    "1874501035": {
+        tier: -1,
+        name: "Rumbagh's Volcanic Crag Storehouse",
+        tag: "Merchanting"
+    },
+    "1874501036": {
+        tier: -1,
+        name: "Rumbagh's Volcanic Crag Dropoff",
+        tag: "Merchanting"
     },
     "1875092977": {
         tier: 3,
@@ -4358,6 +4568,26 @@ export const resourceIndex: ResourceIndex = { // Generated array
         tier: 5,
         name: "Exquisite Magenta Hexite Energy Vessel",
         tag: "Dungeon"
+    },
+    "2109440004": {
+        tier: 1,
+        name: "Starlight Silkmoth Swarm",
+        tag: "Starlight Tailoring Resource"
+    },
+    "2109440005": {
+        tier: -1,
+        name: "Depleted Starlight Silkmoth",
+        tag: "Starlight Tailoring Resource"
+    },
+    "2109440600": {
+        tier: -1,
+        name: "Rumbagh's Lost Gift Shipment",
+        tag: "Seasonal Resource"
+    },
+    "2109440603": {
+        tier: -1,
+        name: "Unopened Shipment from Rumbagh",
+        tag: "Seasonal Resource"
     },
     "2110330714": {
         tier: 10,
