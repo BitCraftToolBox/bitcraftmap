@@ -1,16 +1,34 @@
-# What is this ?
+# BitCraft Map
 
-This is the source repository for [BitCraft Map 🗺️](https://bitcraftmap.com)
+Source of [BitCraft Map](https://bitcraftmap.com), an interactive map of BitCraft Online.
 
-## Overview — Documentation
+## How it works
 
-This file explains how the map is built, how data is loaded, and how you can, as a user, share waypoints with people.
+- **App:** SvelteKit 2 and Svelte 5, built as a static site (`adapter-static`) and deployed to Cloudflare Pages. The map itself is [Leaflet](https://leafletjs.com/) on a [simple CRS](https://leafletjs.com/examples/crs-simple/crs-simple.html), with `leaflet.markercluster`.
+- **Static layers** (terrain tiles, claims, ruins, temples, banks, roads and other points of interest) are read from the prism export CDN (`PUBLIC_EXPORTS_CDN`, default `https://prism.brico.app/release`). Prism's cartographer renders the tiles and `prism-features` builds the GeoJSON; both live in the [prism](https://github.com/BitCraftToolBox/prism) repo.
+- **Live entities** (resources, enemies, online players) come from prism's relay over SpacetimeDB (`PUBLIC_RELAY_HOST`, default `https://st.prism.brico.app`, module `PUBLIC_RELAY_MODULE`, default `prism-release`). See `src/lib/services/relay-service.ts`; the bindings are in `src/relay-bindings`.
+- **Resource and enemy index:** `src/lib/data/resource-index.ts`, refreshed from game data by the `update-data.yml` workflow (`scripts/update-resource-index.ts`).
+- **Coordinates:** the map uses "small hex" coordinates, as shown in the in-game F4 debug menu, from 0 to 23040 (the location X and Z in the game database). Floating small-hex coordinates (players, animals) are accepted too.
 
-- **Tech**: [Leaflet](https://leafletjs.com/) and the [leaflet-control-search](https://github.com/stefanocudini/leaflet-search) plugin.
-- **Map Image**: `assets/maps/map.png` rendered over a [simple CRS map](https://leafletjs.com/examples/crs-simple/crs-simple.html) with custom bounds. This image is generated from BitCraft files.
-- **Coordinate System**: The map will accept "Small Hex" coordinates (see F4 debug menu ingame) Small hex coordinates range from 0 to 23040 and are the location X and location Z you get from the database. The map will also accept Small Floating Hex coordinates (case for players and animals).
-- **Search Plugin**: the search control plugin will look into **ruined cities** and **claims** layers, using the claim name as the searchable text.
-- **Feature to share waypoints**: Share waypoints and shapes by writing GeoJSON.
+### URL parameters
+
+| Parameter | Effect |
+|---|---|
+| `center=x,z`, `zoom=n` | Initial view. |
+| `regionId=7,8,…` | Regions whose live data is shown. |
+| `resourceId=…`, `enemyId=…` | Comma-separated ids to track live. `noColors` disables per-id colors. |
+| `playerId=…`, `followPlayer` | Players to track; `followPlayer` follows the first. |
+| `gistId=…` | Load custom markers from a GitHub Gist (see below). |
+| `#<geojson>` | Load custom markers from the URL hash (see below). |
+
+### Development
+
+```sh
+npm install
+npm run dev      # vite dev server
+npm run check    # svelte-check
+npm run build    # static build into build/
+```
 
 ## Feature — Custom Markers
 
@@ -116,39 +134,33 @@ Any GeoJSON following the RFC linked above and being validated by [geojsonlint](
 
 ### Icon Name Reference (for `iconName`)
 
-The full list of icons available for this properties is available [in this file](./assets/images/manifest.js)
+The full list of icons available for this property is in [`src/lib/data/icons-manifest.ts`](./src/lib/data/icons-manifest.ts).
 
 ### Layer Name Reference (for `turnLayerOn` / `turnLayerOff`)
 
-You can turn on an off these layers :
+You can turn these layers on and off (the canonical list is `LayerName` in [`src/lib/types/layers.ts`](./src/lib/types/layers.ts)):
 
 ``` JS
+eventsLayer
 treesLayer
+hexiteLayer
+makersTreeLayer
+geysersLayer
+hermitCrabDensLayer
+travelerCampLayer
 templesLayer
 ruinedLayer
 banksLayer
+regionalBanksLayer
 marketsLayer
 waystonesLayer
+gridsLayer
+dungeonsLayer
+gameIconsLayer
+territoriesLayer
+towersLayer
 waypointsLayer
-claimT0Layer
-claimT1Layer
-claimT2Layer
-claimT3Layer
-claimT4Layer
-claimT5Layer
-claimT6Layer
-claimT7Layer
-claimT8Layer
-claimT9Layer
-claimT10Layer
-caveT1Layer
-caveT2Layer
-caveT3Layer
-caveT4Layer
-caveT5Layer
-caveT6Layer
-caveT7Layer
-caveT8Layer
-caveT9Layer
-caveT10Layer
+roadsLayer
+claimT0Layer … claimT10Layer
+caveT1Layer … caveT10Layer
 ```
